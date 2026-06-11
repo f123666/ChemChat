@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *2)",
+      "Bash(pip install *)",
+      "Bash(pip list *)"
+    ]
+  }
+}
